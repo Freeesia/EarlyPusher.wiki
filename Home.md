@@ -28,5 +28,5 @@ Welcome to the EarlyPusher wiki!
 * * ルール
 * * 機能
 * 05.ビンカン選手権の説明
-* * ルール
-* * 機能
+  * ルール
+  * 機能
